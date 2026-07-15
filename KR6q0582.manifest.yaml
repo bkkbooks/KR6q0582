@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0582/v1
 canonical_location: https://kanripo.org/bkk/KR6q0582/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 天一悅禪師語錄
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0582_000.yaml, hash: 'sha256:44afc74ca4ffd11ed7c2136f9b72a3d6733b89249283efb4bde508da55debd5b'}
-  - {seq: 1, filename: KR6q0582_001.yaml, hash: 'sha256:2cbbde4981c0c079feda720cd01e9a133e74e6ae7ecc7da9851f25f5dc977eba'}
+  - {seq: 1, filename: KR6q0582_001.yaml, hash: 'sha256:96ab61b308d6a6aa05bb262dfccddd501d555b6b7af8ab57b674b9a7ad09cb50'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0582_000.markers.yaml, hash: 'sha256:000cb6a436c0133902f2af280a3c089ddad5806f0318f6610cef077533fbb486'}
-  - {seq: 1, role: markers, filename: assets/KR6q0582_001.markers.yaml, hash: 'sha256:fa63a0d4126142294dd791f34f0c9b0863f0d32c3dfd4e66569d129ae5a0f928'}
+  - {seq: 1, role: markers, filename: assets/KR6q0582_001.markers.yaml, hash: 'sha256:9b2ce64460b75c96f7ad5b848a1da29522195875561a8f0a4dcdae0d85478c3d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -347,4 +347,7 @@ table_of_contents:
   label: 佛事
   type: mulu
   level: 1
-hash: sha256:6984947d8afafe87565972927f9c7774cd73cf0f27042065dbd68ec44dbe37ae
+hash: sha256:07ec06627c59a086a8bb5a58be75832064bf34abcf3eae5f4ee9bb454093b671
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
